@@ -1,0 +1,42 @@
+==> 2025-10-02 18:19:06 <==
+# cmd: C:\Anaconda3\Scripts\conda-script.py create -p name pandas
+# conda version: 25.5.1
++defaults/noarch::pip-25.2-pyhc872135_0
++defaults/noarch::python-tzdata-2025.2-pyhd3eb1b0_0
++defaults/noarch::tzdata-2025b-h04d1e81_0
++defaults/win-64::blas-1.0-mkl
++defaults/win-64::bottleneck-1.4.2-py313h2cb717b_0
++defaults/win-64::bzip2-1.0.8-h2bbff1b_6
++defaults/win-64::ca-certificates-2025.9.9-haa95532_0
++defaults/win-64::expat-2.7.1-h8ddb27b_0
++defaults/win-64::intel-openmp-2025.0.0-haa95532_1164
++defaults/win-64::libffi-3.4.4-hd77b12b_1
++defaults/win-64::libmpdec-4.0.0-h827c3e9_0
++defaults/win-64::libzlib-1.3.1-h02ab6af_0
++defaults/win-64::mkl-2025.0.0-h5da7b33_930
++defaults/win-64::mkl-service-2.4.0-py313h827c3e9_3
++defaults/win-64::mkl_fft-1.3.11-py313h5810407_1
++defaults/win-64::mkl_random-1.2.8-py313hedd7022_1
++defaults/win-64::numexpr-2.11.0-py313h7660c64_1
++defaults/win-64::numpy-2.3.3-py313h050da96_0
++defaults/win-64::numpy-base-2.3.3-py313h1e017a8_0
++defaults/win-64::openssl-3.0.17-h35632f6_0
++defaults/win-64::pandas-2.3.2-py313h42c1672_0
++defaults/win-64::python-3.13.7-h260b955_100_cp313
++defaults/win-64::python-dateutil-2.9.0post0-py313haa95532_2
++defaults/win-64::python_abi-3.13-1_cp313
++defaults/win-64::pytz-2025.2-py313haa95532_0
++defaults/win-64::setuptools-72.1.0-py313haa95532_0
++defaults/win-64::six-1.17.0-py313haa95532_0
++defaults/win-64::sqlite-3.50.2-hda9a48d_1
++defaults/win-64::tbb-2022.0.0-h214f63a_0
++defaults/win-64::tbb-devel-2022.0.0-h214f63a_0
++defaults/win-64::tk-8.6.15-hf199647_0
++defaults/win-64::ucrt-10.0.22621.0-haa95532_0
++defaults/win-64::vc-14.3-h2df5915_10
++defaults/win-64::vc14_runtime-14.44.35208-h4927774_10
++defaults/win-64::vs2015_runtime-14.44.35208-ha6b5a95_10
++defaults/win-64::wheel-0.45.1-py313haa95532_0
++defaults/win-64::xz-5.6.4-h4754444_1
++defaults/win-64::zlib-1.3.1-h02ab6af_0
+# update specs: ['pandas']
